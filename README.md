@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="jinx-hero.svg" width="100%" alt="Sukot">
+<img src="sukot-hero.svg" width="100%" alt="Sukot">
 
 <br>
 
-<img src="jinx-typing.svg" width="100%" alt="سوکوت">
+<img src="sukot-typing.svg" width="100%" alt="سوکوت">
 
 <p>
 <a href="https://t.me/SUKOT1344"><img src="https://img.shields.io/badge/Telegram-@SUKOT1344-2AABEE?style=for-the-badge&logo=telegram&logoColor=white&labelColor=070b16" alt="Telegram"></a>
@@ -35,7 +35,7 @@
 
 <br>
 
-<img src="jinx-stats.svg" width="100%" alt="آمار">
+<img src="sukot-stats.svg" width="100%" alt="آمار">
 
 <br>
 
@@ -47,7 +47,7 @@
 
 </div>
 
-<img src="jinx-showcase.webp" width="100%" alt="پنل، صفحه‌ی آماده شدن و صفحه‌ی اشتراک سوکوت">
+<img src="sukot-showcase.webp" width="100%" alt="پنل، صفحه‌ی آماده شدن و صفحه‌ی اشتراک سوکوت">
 
 <table>
 <tr>
@@ -57,7 +57,7 @@
 </tr>
 </table>
 
-<img src="jinx-line.svg" width="100%" alt="">
+<img src="sukot-line.svg" width="100%" alt="">
 
 <a name="why"></a>
 
@@ -126,27 +126,27 @@
 | صفحه‌ی 502 موقع روشن شدن | خطای خام | **صفحه‌ی «در حال آماده شدن»** |
 | چند لوکیشن روی یک پنل | پیچیده | **با یک کد اتصال** |
 
-<img src="jinx-line.svg" width="100%" alt="">
+<img src="sukot-line.svg" width="100%" alt="">
 
 <a name="deploy"></a>
 
 ## از دیپلوی تا پنل آماده، بدون دست زدن به کیبورد
 
-<img src="jinx-boot.svg" width="100%" alt="مراحل راه‌اندازی خودکار">
+<img src="sukot-boot.svg" width="100%" alt="مراحل راه‌اندازی خودکار">
 
 همین که Railway دیپلوی رو شروع کنه، سوکوت خودش همه‌ی مراحل رو پشت سر هم انجام میده. تو فقط دامنه رو باز می‌کنی و درصد پیشرفت رو می‌بینی. وقتی به ۱۰۰ رسید، خودش می‌برتت داخل پنل.
 
-<img src="jinx-line.svg" width="100%" alt="">
+<img src="sukot-line.svg" width="100%" alt="">
 
 <a name="flow"></a>
 
 ## مسیر یک اتصال
 
-<img src="jinx-flow.svg" width="100%" alt="مسیر اتصال">
+<img src="sukot-flow.svg" width="100%" alt="مسیر اتصال">
 
 همه‌چیز توی **یک سرویس Railway** اجرا میشه: پنل پاسارگارد، هسته‌ی Xray و nginx. اتصال کاربر از لبه‌ی TLS ریل‌وی روی پورت 443 وارد میشه، nginx بدون بافر و بدون مکث ردش می‌کنه، و هسته‌ی Xray با کمترین تأخیر بیرونش می‌فرسته.
 
-<img src="jinx-line.svg" width="100%" alt="">
+<img src="sukot-line.svg" width="100%" alt="">
 
 <a name="features"></a>
 
@@ -224,7 +224,7 @@
 
 </details>
 
-<img src="jinx-line.svg" width="100%" alt="">
+<img src="sukot-line.svg" width="100%" alt="">
 
 <a name="configs"></a>
 
@@ -245,13 +245,13 @@
 
 **اپ‌های سازگار:** v2rayNG · v2rayN · Hiddify · V2Box · Streisand · NekoBox · Happ · Clash Meta · sing-box
 
-<img src="jinx-line.svg" width="100%" alt="">
+<img src="sukot-line.svg" width="100%" alt="">
 
 <a name="guard"></a>
 
 ## ربات‌های نگهبان
 
-<img src="jinx-guard.svg" width="100%" alt="ربات‌های نگهبان">
+<img src="sukot-guard.svg" width="100%" alt="ربات‌های نگهبان">
 
 | ربات | کاری که می‌کنه |
 | :-- | :-- |
@@ -266,7 +266,7 @@
 
 > اگه یک بخش با ۴ بار تعمیر در ۱۵ دقیقه درست نشد، کل سرویس تمیز ری‌استارت میشه. وضعیت زنده‌ی همه‌ی ربات‌ها روی `/jx-status`.
 
-<img src="jinx-line.svg" width="100%" alt="">
+<img src="sukot-line.svg" width="100%" alt="">
 
 <a name="install"></a>
 
@@ -293,7 +293,7 @@
 
 > **مهم:** بعد از اولین ورود، از منوی پنل گزینه‌ی **تغییر رمز** رو بزن و رمز قوی بذار.
 
-<img src="jinx-line.svg" width="100%" alt="">
+<img src="sukot-line.svg" width="100%" alt="">
 
 <a name="more"></a>
 
@@ -371,11 +371,11 @@
 | `jinx-home.html` · `jinx-wait.html` | صفحه‌ی آماده شدن و جایگزین خطای 502 |
 | `sub.html` | صفحه‌ی اشتراک کاربرها |
 | `healthcheck.sh` | بررسی سلامت سرویس |
-| `jinx-*.svg` · `jinx-showcase.webp` · `logo.svg` | تصاویر همین صفحه و لوگو |
+| `sukot-*.svg` · `sukot-showcase.webp` · `logo.svg` | تصاویر همین صفحه و لوگو |
 
 </details>
 
-<img src="jinx-line.svg" width="100%" alt="">
+<img src="sukot-line.svg" width="100%" alt="">
 
 <a name="faq"></a>
 
@@ -415,7 +415,7 @@
 
 <a name="channel"></a>
 
-<a href="https://t.me/SUKOT1344"><img src="jinx-channel.svg" width="100%" alt="کانال تلگرام Sukot"></a>
+<a href="https://t.me/SUKOT1344"><img src="sukot-channel.svg" width="100%" alt="کانال تلگرام Sukot"></a>
 
 <div align="center">
 
