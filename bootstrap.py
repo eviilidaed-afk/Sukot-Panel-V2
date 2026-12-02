@@ -57,7 +57,7 @@ TEMPLATES = [  # name, GB, days, groups, old name (renamed in place)
     ("◈ Phantom · 100GB · 30 روز", 100, 30, ("std", "ip"), None),
     ("◈ Phantom · نامحدود · 30 روز", 0, 30, ("std", "ip"), None),
 ]
-FIRST_USER = os.getenv("FIRST_USER", "jinx_user1")
+FIRST_USER = os.getenv("FIRST_USER", "sukot_user1")
 
 TOKEN = None
 CORE_ID = None
@@ -254,7 +254,7 @@ def ensure_owner():
     """First boot: owner = admin/admin. After that the password is YOURS: change it in the panel
     or with the owner key (API Keys page). Bootstrap never touches it again."""
     if owner_token() is None:
-        code, res = req("POST", "/api/setup/owner", {"key": temp_key(), "username": "jinxowner", "password": strong_tmp()}, token=None)
+        code, res = req("POST", "/api/setup/owner", {"key": temp_key(), "username": "sukotowner", "password": strong_tmp()}, token=None)
         if code not in (200, 201, 409): log(f"owner create failed {code}: {res}")
         if os.path.exists(MARKER): os.remove(MARKER)
     if not os.path.exists(MARKER):
