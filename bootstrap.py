@@ -249,10 +249,14 @@ def owner_token():
 
 MARKER = f"{DATA}/.owner_initialized"
 RESELLER_MARKER = f"{DATA}/.reseller_initialized"
+ADMIN_MARK = f"{DATA}/.sukot_admin"     # one-time repair marker: make sure the owner login is admin/admin
 
 def ensure_owner():
     """First boot: owner = admin/admin. After that the password is YOURS: change it in the panel
-    or with the owner key (API Keys page). Bootstrap never touches it again."""
+    or with the owner key (API Keys page). Bootstrap never touches it again.
+    One-time repair (below): if the owner login is NOT admin/admin anymore (password lost or left
+    over from an older install), it is set back to admin/admin and PROVEN with a real panel login,
+    so the owner can never be locked out. Runs once per install, then the password stays yours."""
     if owner_token() is None:
         code, res = req("POST", "/api/setup/owner", {"key": temp_key(), "username": "sukotowner", "password": strong_tmp()}, token=None)
         if code not in (200, 201, 409): log(f"owner create failed {code}: {res}")
@@ -261,6 +265,21 @@ def ensure_owner():
         if write_password("owner", USER, PASS):
             open(MARKER, "w").write(str(int(time.time())))
             log("owner ready:", USER, "/", PASS, "(first boot)")
+    try:
+        if not os.path.exists(ADMIN_MARK) and owner_token() is not None:
+            if _login_works(USER, PASS):                      # admin/admin already logs in: nothing to change
+                open(ADMIN_MARK, "w").write(str(int(time.time())))
+            else:                                             # locked out: put admin/admin back and prove it
+                for _ in range(2):
+                    if write_password("owner", USER, PASS) and _login_works(USER, PASS):
+                        open(ADMIN_MARK, "w").write(str(int(time.time())))
+                        log("owner login repaired: admin/admin (verified by a real login)")
+                        break
+                    time.sleep(1)
+                else:
+                    log("admin/admin repair did not verify — retried on next boot")
+    except Exception as e:
+        log("admin/admin repair check:", e)
 
 def print_owner_key():
     try:
