@@ -3,10 +3,13 @@
    follows light/dark, the selected accent color and the panel language.
    1) Sidebar shows only: Dashboard, Users, API Keys, Templates, Bulk Actions, Settings, Support
       (+ Admins for the owner only, to create resellers).
-   2) Owner only: two items inside the panel's own menu (desktop and the mobile menu):
-      Change password, Proxy IP. The pages live outside the panel's React tree, so the panel
-      can re-render freely without wiping what you type, and panel hotkeys never swallow your keys.
-   3) Sidebar footer: Telegram channel as a normal menu item. */
+   2) Owner tools inside the panel's own menu (desktop and the mobile menu):
+      "Clean IPs" (multi-IP add + Sukot Top-50 preset) and "Change password". They also live on a
+      floating quick button, so they are always reachable. The pages sit outside the panel's React
+      tree, so the panel can re-render freely without wiping what you type, and panel hotkeys never
+      swallow your keys.
+   3) Sidebar footer: Telegram channel as a normal menu item.
+   4) Floating corner buttons: Clean IPs + color themes (رنگ‌بندی). */
 (function () {
   "use strict";
   function norm(t) { return String(t || "").split(String.fromCharCode(8204)).join(" ").replace(/\s+/g, " ").trim().toLowerCase(); }
@@ -115,7 +118,7 @@
       g2: "از Settings، بخش Region رو روی لوکیشن دلخواه بذار.",
       g3: "توی Variables بذار: ", g4: "از Networking یه دامنه روی پورت 8080 و یه TCP Proxy روی پورت 62050 بساز.",
       g5: "حدود یه دقیقه بعد لوکیشن اینجا نشون داده میشه و کانفیگ‌هاش به اشتراک کاربرها اضافه میشه.",
-      channel: "کانال تلگرام", grp: "مدیریت پیشرفته", pOwner: "امنیت مالک", pPass: "تغییر رمز", dPass: "رمز ورود مالک پنل رو مستقیم عوض کن. رمز قوی بذار و جایی امن نگهش دار.", pLoc: "لوکیشن‌ها", pIp: "آی‌پی پروکسی",
+      channel: "کانال تلگرام", grp: "مدیریت پیشرفته", pOwner: "امنیت مالک", pPass: "تغییر رمز", dPass: "رمز ورود مالک پنل رو مستقیم عوض کن. رمز قوی بذار و جایی امن نگهش دار.", pLoc: "لوکیشن‌ها", pIp: "آی‌پی‌ها",
       dOwner: "کلید موقت ورود، تغییر مستقیم رمز مالک و فعالیت‌های اخیر.", dLoc: "سرورهای لوکیشن‌های دیگه رو به همین پنل وصل کن.", dIp: "آی‌پی بده؛ هر کدوم با یک اتصال واقعی کانفیگ تست میشه، کشورش خودکار پیدا میشه و فقط سالم‌ها روی کانفیگ‌ها میرن.",
       tIp: "آی‌پی تمیز", ipD: "یک یا چند آی‌پی بنویس یا فایل بده. سرور هر آی‌پی رو با دست‌دادن واقعی کانفیگ تست می‌کنه، کشور و شهرش رو پیدا می‌کنه و سالم‌ها رو با اسم همون کشور روی کانفیگ‌ها می‌ذاره. اگه توی اون کشور لوکیشن داشته باشی، کانفیگ‌ها از همون لوکیشن میان.",
       ipUp: "آپلود فایل", ipTest: "تست و ذخیره", ipPh: "هر خط یه آی‌پی، آی‌پی:پورت یا رنج CIDR", ipTesting: "در حال تست", ipOk: " سالم", ipNone: "هیچ آی‌پی‌ای به این پنل نرسید.",
@@ -143,7 +146,7 @@
       g2: "In Settings, set Region to the location you want.",
       g3: "In Variables set: ", g4: "In Networking, generate a domain on port 8080 and a TCP Proxy on port 62050.",
       g5: "About a minute later the location shows up here and its configs are added to every subscription.",
-      channel: "Telegram channel", grp: "Advanced", pOwner: "Owner security", pPass: "Change password", dPass: "Change the panel owner password directly. Use a strong one and keep it safe.", pLoc: "Locations", pIp: "Proxy IP",
+      channel: "Telegram channel", grp: "Advanced", pOwner: "Owner security", pPass: "Change password", dPass: "Change the panel owner password directly. Use a strong one and keep it safe.", pLoc: "Locations", pIp: "Clean IPs",
       dOwner: "Temporary login key, direct owner password change and recent activity.", dLoc: "Connect servers in other regions to this panel.", dIp: "Add IPs; each one is tested with a real config handshake, its country is found automatically and only working ones go on the configs.",
       tIp: "Clean IP", ipD: "Type one or more IPs or upload a file. The server tests each IP with a real config handshake, finds its country and city, and puts the working ones on the configs under that country's name. If you have a location in that country, the configs come from that location.",
       ipUp: "Upload file", ipTest: "Test and save", ipPh: "One IP per line, ip:port or CIDR", ipTesting: "Testing", ipOk: " working", ipNone: "None of these IPs reach this panel.",
@@ -679,8 +682,8 @@
     return box;
   }
 
-  /* ---------- 2) owner items inside the panel's own menu ("Change password", "Proxy IP") + their pages ---------- */
-  var PAGES = [["pass", "lock", "pPass"], ["ip", "globe", "pIp"]];
+  /* ---------- 2) owner items inside the panel's own menu ("Clean IPs", "Change password") + their pages ---------- */
+  var PAGES = [["ip", "wand", "pIp"], ["pass", "lock", "pPass"]];
   var SETTINGS = ["تنظیمات", "settings", "настройки", "设置"].map(norm);
   var CUR = null, host = null, openedAt = "", placeT = 0, PKEY = "jx-page";
   try { CUR = sessionStorage.getItem(PKEY) || null; if (CUR && !/^(pass|ip)$/.test(CUR)) CUR = null; } catch (e) {}
@@ -704,7 +707,7 @@
   }
   function sidebarGroup() {
     var all = document.querySelectorAll("li.jx-li");
-    if (OWNER !== true) { for (var r = 0; r < all.length; r++) all[r].remove(); return; }
+    if (OWNER === false || !findToken()) { for (var r = 0; r < all.length; r++) all[r].remove(); return; }   /* logged out or confirmed reseller: hide. Owner-or-unknown: SHOW (server still checks rights on every action) */
     var cs = document.querySelectorAll('[data-sidebar="content"]');
     for (var i = 0; i < cs.length; i++) {
       var c = cs[i], mine = c.querySelectorAll("li.jx-li");
@@ -815,7 +818,6 @@
     sidebarGroup();
     if (!CUR) return;
     if (OWNER === false || !findToken()) { closePage(true); return; }  /* logged out or reseller */
-    if (OWNER !== true) return;                                         /* still checking who you are */
     if (openedAt && openedAt !== location.pathname + location.hash) { closePage(true); return; }
     if (!host || !document.body.contains(host) || host.style.display === "none") { openPage(CUR); return; }
     render(); place(); dimNative(true);
@@ -924,6 +926,33 @@
     var pop2 = document.getElementById("jx-theme-pop"); if (pop2) pop2.dir = lang() === "fa" ? "rtl" : "ltr";
   }
 
+  /* ---------- floating "آی‌پی‌ها" quick button: always reachable (desktop + mobile), opens the clean-IP page ---------- */
+  function ipUI() {
+    var show = OWNER !== false && !!findToken();          /* logged in, not a confirmed reseller */
+    var btn = document.getElementById("jx-ip-btn");
+    if (!show) { if (btn) btn.remove(); return; }
+    if (!document.getElementById("jx-ip-ui-css")) {
+      var st = document.createElement("style"); st.id = "jx-ip-ui-css";
+      st.textContent = "#jx-ip-btn{position:fixed;bottom:16px;inset-inline-start:16px;z-index:2147483000;height:44px;padding:0 16px 0 14px;border-radius:999px;border:1px solid hsl(var(--primary)/.45);background:hsl(var(--card)/.78);color:hsl(var(--primary));backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:0 10px 30px -10px hsl(var(--primary)/.65),0 2px 10px rgb(0 0 0/.25);cursor:pointer;display:flex;align-items:center;gap:8px;font-family:inherit;font-size:13.5px;font-weight:600;transition:transform .15s ease,box-shadow .15s ease}" +
+        "#jx-ip-btn:hover{transform:translateY(-2px);box-shadow:0 14px 36px -10px hsl(var(--primary)/.8),0 2px 10px rgb(0 0 0/.25)}#jx-ip-btn svg{width:18px;height:18px;flex-shrink:0}" +
+        "@media(max-width:640px){#jx-ip-btn{bottom:14px;inset-inline-start:14px;padding:0 13px 0 12px;font-size:12.5px}}";
+      document.head.appendChild(st);
+    }
+    if (!btn) {
+      btn = document.createElement("button"); btn.id = "jx-ip-btn"; btn.type = "button";
+      btn.setAttribute("aria-label", T("pIp")); btn.title = T("pIp");
+      btn.innerHTML = I.wand + "<span></span>";
+      btn.querySelector("span").textContent = T("pIp");
+      btn.onclick = function (e) { e.preventDefault(); e.stopPropagation(); if (CUR === "ip") { closePage(false); } else openPage("ip"); };
+      document.body.appendChild(btn);
+    }
+    var lbl = btn.querySelector("span"); if (lbl && lbl.textContent !== T("pIp")) lbl.textContent = T("pIp");
+    btn.title = T("pIp"); btn.setAttribute("aria-label", T("pIp"));
+    btn.dir = lang() === "fa" ? "rtl" : "ltr";
+    var want = CUR === "ip" ? "none" : "flex";              /* hidden while its own page is open */
+    if (btn.style.display !== want) btn.style.display = want;
+  }
+
   /* ---------- run + keep up with page changes ---------- */
   var queued = false;
   function tick() {
@@ -933,6 +962,7 @@
     try { skin(); } catch (e) {}
     try { applyTheme(themeId()); } catch (e) {}
     try { themeUI(); } catch (e) {}
+    try { ipUI(); } catch (e) {}
     try { brandChip(); } catch (e) {}
   }
   var lastRun = 0;
