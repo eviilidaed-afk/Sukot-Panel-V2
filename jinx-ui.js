@@ -119,7 +119,8 @@
       dOwner: "کلید موقت ورود، تغییر مستقیم رمز مالک و فعالیت‌های اخیر.", dLoc: "سرورهای لوکیشن‌های دیگه رو به همین پنل وصل کن.", dIp: "آی‌پی بده؛ هر کدوم با یک اتصال واقعی کانفیگ تست میشه، کشورش خودکار پیدا میشه و فقط سالم‌ها روی کانفیگ‌ها میرن.",
       tIp: "آی‌پی تمیز", ipD: "یک یا چند آی‌پی بنویس یا فایل بده. سرور هر آی‌پی رو با دست‌دادن واقعی کانفیگ تست می‌کنه، کشور و شهرش رو پیدا می‌کنه و سالم‌ها رو با اسم همون کشور روی کانفیگ‌ها می‌ذاره. اگه توی اون کشور لوکیشن داشته باشی، کانفیگ‌ها از همون لوکیشن میان.",
       ipUp: "آپلود فایل", ipTest: "تست و ذخیره", ipPh: "هر خط یه آی‌پی، آی‌پی:پورت یا رنج CIDR", ipTesting: "در حال تست", ipOk: " سالم", ipNone: "هیچ آی‌پی‌ای به این پنل نرسید.",
-      ipSaved: "لیست آی‌پی ذخیره شد", ipApplied: "روی کانفیگ‌ها اعمال شد", ipS1: "آی‌پی فعال", ipS2: "کشور", ipS3: "بهترین پینگ", ipS4: "آخرین بررسی", phTest: "تست اتصال و کانفیگ", phGeo: "پیدا کردن کشور آی‌پی‌ها", phLoc: "وصل کردن به لوکیشن همون کشور", ipLive: "سریع‌ترین‌ها تا الان", ipOkN: " سالم", ipBadN: " رد شده", wTcp: "به سرور نرسید", wTls: "گواهی نامعتبر", wHttp: "مال این سرویس نیست", wWs: "کانفیگ جواب نداد", ipBadT: "آی‌پی‌های رد شده", ipList: "آی‌پی‌های روی کانفیگ‌ها", ipRetest: "بررسی دوباره", ipRetOk: "همه دوباره بررسی شدن", ipRm: "حذف", ipVia: "لوکیشن ", ipMain: "سرور اصلی", ipPrev: "اسم کانفیگ‌ها: ", ipAuto: "آی‌پی‌های روی کانفیگ هر ۱۰ دقیقه خودکار بررسی میشن و اگه یکی خراب بشه، بعدی جاش میاد.", ipUse: "روی کانفیگ", ipSpare: "ذخیره", ms: " ms", ipGroup: "گروه", ipGroupD: "خودکار ساخته شد. به هر کاربری این گروه رو بدی، کانفیگ‌های آی‌پی هم می‌گیره. قالب‌های ◈ Phantom هم آماده‌ان.", ipPer: "آی‌پی برای هر کانفیگ", ipShare: "برای همه‌ی کاربرها فعال باشه", ipClear: "حذف لیست", ipEmpty: "هنوز لیستی ذخیره نشده.", ipCount: " آی‌پی فعال"
+      ipSaved: "لیست آی‌پی ذخیره شد", ipApplied: "روی کانفیگ‌ها اعمال شد", ipS1: "آی‌پی فعال", ipS2: "کشور", ipS3: "بهترین پینگ", ipS4: "آخرین بررسی", phTest: "تست اتصال و کانفیگ", phGeo: "پیدا کردن کشور آی‌پی‌ها", phLoc: "وصل کردن به لوکیشن همون کشور", ipLive: "سریع‌ترین‌ها تا الان", ipOkN: " سالم", ipBadN: " رد شده", wTcp: "به سرور نرسید", wTls: "گواهی نامعتبر", wHttp: "مال این سرویس نیست", wWs: "کانفیگ جواب نداد", ipBadT: "آی‌پی‌های رد شده", ipList: "آی‌پی‌های روی کانفیگ‌ها", ipRetest: "بررسی دوباره", ipRetOk: "همه دوباره بررسی شدن", ipRm: "حذف", ipVia: "لوکیشن ", ipMain: "سرور اصلی", ipPrev: "اسم کانفیگ‌ها: ", ipAuto: "آی‌پی‌های روی کانفیگ هر ۱۰ دقیقه خودکار بررسی میشن و اگه یکی خراب بشه، بعدی جاش میاد.", ipUse: "روی کانفیگ", ipSpare: "ذخیره", ms: " ms", ipGroup: "گروه", ipGroupD: "خودکار ساخته شد. به هر کاربری این گروه رو بدی، کانفیگ‌های آی‌پی هم می‌گیره. قالب‌های ◈ Phantom هم آماده‌ان.", ipPer: "آی‌پی برای هر کانفیگ", ipShare: "برای همه‌ی کاربرها فعال باشه", ipClear: "حذف لیست", ipEmpty: "هنوز لیستی ذخیره نشده.", ipCount: " آی‌پی فعال",
+      ipBest: "۵۰ آی‌پی برتر سوکوت", ipBestD: "لیست آماده‌ی ۵۰ آی‌پی تست‌شده — ۲۰ تا از لبه‌ی Railway (مخصوص همین پنل) و ۳۰ تا از لبه‌ی کلودفلر (برای دامنه‌ی پشت کلودفلر). پنل هرکدوم رو با اتصال واقعی چک می‌کنه و فقط سالم‌ها روی کانفیگ‌ها میرن.", ipPaste: "از کلیپ‌بورد", ipValid: "آی‌پی معتبر", theme: "رنگ‌بندی پنل", thDef: "پیش‌فرض پنل", th1: "آبی یخی سوکوت", th2: "زمرد", th3: "بنفش کهکشانی", th4: "رز", th5: "غروب طلایی", th6: "اقیانوس"
     },
     en: {
       title: "Owner access", desc: "Change the owner password with a one-time key or directly, and manage locations.",
@@ -146,10 +147,16 @@
       dOwner: "Temporary login key, direct owner password change and recent activity.", dLoc: "Connect servers in other regions to this panel.", dIp: "Add IPs; each one is tested with a real config handshake, its country is found automatically and only working ones go on the configs.",
       tIp: "Clean IP", ipD: "Type one or more IPs or upload a file. The server tests each IP with a real config handshake, finds its country and city, and puts the working ones on the configs under that country's name. If you have a location in that country, the configs come from that location.",
       ipUp: "Upload file", ipTest: "Test and save", ipPh: "One IP per line, ip:port or CIDR", ipTesting: "Testing", ipOk: " working", ipNone: "None of these IPs reach this panel.",
-      ipSaved: "IP list saved", ipApplied: "Applied to the configs", ipS1: "Active IPs", ipS2: "Countries", ipS3: "Best ping", ipS4: "Last check", phTest: "Testing connection and config", phGeo: "Finding each IP's country", phLoc: "Linking to the location in that country", ipLive: "Fastest so far", ipOkN: " working", ipBadN: " failed", wTcp: "Unreachable", wTls: "Bad certificate", wHttp: "Not this service", wWs: "Config did not answer", ipBadT: "Failed IPs", ipList: "IPs on the configs", ipRetest: "Check again", ipRetOk: "All checked again", ipRm: "Remove", ipVia: "Location ", ipMain: "Main server", ipPrev: "Config names: ", ipAuto: "IPs on the configs are checked every 10 minutes; a dead one is replaced by the next best automatically.", ipUse: "On configs", ipSpare: "Spare", ms: " ms", ipGroup: "Group", ipGroupD: "was created automatically. Give it to any user and they get the clean IP configs too. ◈ Phantom templates are ready.", ipPer: "IPs per config", ipShare: "Enable for all users", ipClear: "Remove list", ipEmpty: "No list saved yet.", ipCount: " active IPs"
+      ipSaved: "IP list saved", ipApplied: "Applied to the configs", ipS1: "Active IPs", ipS2: "Countries", ipS3: "Best ping", ipS4: "Last check", phTest: "Testing connection and config", phGeo: "Finding each IP's country", phLoc: "Linking to the location in that country", ipLive: "Fastest so far", ipOkN: " working", ipBadN: " failed", wTcp: "Unreachable", wTls: "Bad certificate", wHttp: "Not this service", wWs: "Config did not answer", ipBadT: "Failed IPs", ipList: "IPs on the configs", ipRetest: "Check again", ipRetOk: "All checked again", ipRm: "Remove", ipVia: "Location ", ipMain: "Main server", ipPrev: "Config names: ", ipAuto: "IPs on the configs are checked every 10 minutes; a dead one is replaced by the next best automatically.", ipUse: "On configs", ipSpare: "Spare", ms: " ms", ipGroup: "Group", ipGroupD: "was created automatically. Give it to any user and they get the clean IP configs too. ◈ Phantom templates are ready.", ipPer: "IPs per config", ipShare: "Enable for all users", ipClear: "Remove list", ipEmpty: "No list saved yet.", ipCount: " active IPs",
+      ipBest: "Sukot Top-50 IPs", ipBestD: "A ready list of 50 latency-tested IPs — 20 from the Railway edge (this panel) and 30 from Cloudflare's edge (for CDN-fronted domains). The panel live-tests each one with a real handshake and only working IPs go on the configs.", ipPaste: "Paste", ipValid: "valid IPs", theme: "Panel theme", thDef: "Panel default", th1: "Sukot Ice", th2: "Emerald", th3: "Galaxy Violet", th4: "Rose", th5: "Golden Sunset", th6: "Ocean"
     }
   };
   var IPJ = null;   /* running clean IP test: survives a language rebuild of the page */
+  /* ---------- Sukot Top-50: 20 Railway anycast-edge IPs (work out-of-the-box with this panel's SNI)
+     + 30 fastest Cloudflare edge IPs (for CDN-fronted custom domains). Every IP was probe-tested
+     with a full TLS handshake and the list is sorted by latency; the panel live-tests each one
+     again from the server before anything is applied. ---------- */
+  var IP50 = "153.52.255.112\n153.52.255.104\n153.52.255.117\n153.52.255.68\n104.27.86.224\n153.52.255.69\n153.52.255.105\n153.52.255.62\n104.21.71.132\n153.52.255.27\n153.52.255.100\n153.52.255.39\n104.16.247.17\n104.18.110.115\n153.52.255.96\n153.52.255.50\n153.52.255.78\n153.52.255.7\n153.52.255.118\n153.52.255.49\n153.52.255.76\n153.52.255.85\n153.52.255.33\n153.52.255.15\n104.25.230.235\n104.17.158.42\n172.66.217.161\n141.101.114.81\n103.21.244.202\n104.18.155.217\n104.20.62.179\n172.65.42.8\n104.18.245.84\n104.24.234.187\n198.41.203.137\n172.66.195.46\n104.18.14.53\n188.114.96.54\n104.18.152.161\n162.159.92.220\n104.25.10.195\n104.17.56.222\n162.159.137.220\n104.21.38.42\n172.66.205.218\n104.18.52.201\n188.114.97.158\n104.24.156.186\n172.67.158.17\n141.101.113.213";
   function T(k) { var L = STR[lang()] || STR.en; return L[k] != null ? L[k] : STR.en[k]; }
   function num(n) { return lang() === "fa" ? fa(n) : String(n); }
   function ago(t) {
@@ -285,6 +292,7 @@
     ".pg-ok .ibd summary{cursor:pointer;display:flex;align-items:center;gap:8px;list-style:none}.pg-ok .ibd summary::-webkit-details-marker{display:none}" +
     ".pg-ok .ibd .bl{margin-top:8px;display:flex;flex-wrap:wrap;gap:6px}.pg-ok .ibd .bl code{flex:none;display:inline-block;padding:2px 8px;font-size:12px;font-weight:500;cursor:default}" +
     ".pg-ok .ipv2{margin-top:8px;font-size:12px;color:hsl(var(--muted-foreground));line-height:1.8;overflow-wrap:anywhere}" +
+    ".pg-ok .ipq{margin:0 0 8px}.pg-ok .ipq .bt{height:30px;padding:0 12px;font-size:12.5px}.pg-ok .ipq .ipcnt{margin-inline-start:auto;height:24px}" +
     "@media(max-width:640px){.pg-ok .ist{grid-template-columns:repeat(2,minmax(0,1fr))}}" +
     "@media(max-width:640px){.pg-ok .shr{margin-inline-start:0;width:100%}.pg-ok .hd{padding:16px 16px 0}.pg-ok .bd{padding:14px 16px 16px}.pg-ok .tb{display:flex;width:100%}.pg-ok .tb button{flex:1 1 0;min-width:0;padding:0 6px;gap:5px;font-size:12px}.pg-ok .tb button span{overflow:hidden;text-overflow:ellipsis}.pg-ok .tb button:not(.on) svg{display:none}.pg-ok .au .g2x{grid-template-columns:1fr}.pg-ok .row .bt{flex:1}}" +
     "@media(prefers-reduced-motion:reduce){.pg-ok *{transition:none!important}}";
@@ -307,7 +315,10 @@
     clock: svg('<circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>'),
     plus: svg('<path d="M5 12h14"/><path d="M12 5v14"/>'),
     trash: svg('<path d="M3 6h18"/><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"/><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/>'),
-    send: svg('<path d="M14.54 21.69a.5.5 0 0 0 .94-.03l6.5-19a.5.5 0 0 0-.64-.64l-19 6.5a.5.5 0 0 0-.03.94l7.93 3.18a2 2 0 0 1 1.11 1.11z"/><path d="m21.85 2.15-10.94 10.93"/>')
+    send: svg('<path d="M14.54 21.69a.5.5 0 0 0 .94-.03l6.5-19a.5.5 0 0 0-.64-.64l-19 6.5a.5.5 0 0 0-.03.94l7.93 3.18a2 2 0 0 1 1.11 1.11z"/><path d="m21.85 2.15-10.94 10.93"/>'),
+    sparkles: svg('<path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"/><path d="M20 3v4"/><path d="M22 5h-4"/><path d="M4 17v2"/><path d="M5 18H3"/>'),
+    clip: svg('<rect width="8" height="4" x="8" y="2" rx="1" ry="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/>'),
+    palette: svg('<circle cx="13.5" cy="6.5" r=".5" fill="currentColor"/><circle cx="17.5" cy="10.5" r=".5" fill="currentColor"/><circle cx="8.5" cy="7.5" r=".5" fill="currentColor"/><circle cx="6.5" cy="12.5" r=".5" fill="currentColor"/><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"/>')
   };
   var SKEY = "pg-ok-live";
 
@@ -356,6 +367,11 @@
         '<div class="pn" data-p="i">' +
           '<div class="ist"><div><small>' + T("ipS1") + '</small><b class="sv1">-</b></div><div><small>' + T("ipS2") + '</small><b class="sv2">-</b></div><div><small>' + T("ipS3") + '</small><b class="sv3">-</b></div><div><small>' + T("ipS4") + '</small><b class="sv4">-</b></div></div>' +
           '<p class="mt" style="margin:0 0 12px;line-height:1.8">' + T("ipD") + '</p>' +
+          '<div class="row ipq">' +
+            '<button class="bt ol sm ibest" type="button">' + I.sparkles + '<span>' + T("ipBest") + '</span></button>' +
+            '<button class="bt ol sm ipaste" type="button">' + I.clip + '<span>' + T("ipPaste") + '</span></button>' +
+            '<span class="bdg ok ipcnt" style="display:none"></span>' +
+          '</div>' +
           '<textarea class="ipt" dir="ltr" spellcheck="false" placeholder="' + T("ipPh") + '"></textarea>' +
           '<div class="row" style="margin-top:10px"><button class="bt ig" type="button">' + I.check + '<span>' + T("ipTest") + '</span></button><label class="bt ol iu2">' + I.plus + '<span>' + T("ipUp") + '</span><input type="file" class="ipf" accept=".txt,.csv,.json,text/plain" multiple hidden></label>' +
           '<label class="shr"><span>' + T("ipPer") + '</span><select class="ipr2"><option value="1">' + num(1) + '</option><option value="2" selected>' + num(2) + '</option><option value="3">' + num(3) + '</option><option value="5">' + num(5) + '</option><option value="10">' + num(10) + '</option></select></label>' +
@@ -528,7 +544,8 @@
     /* clean IP (owner list): test, find country, link to a location, live progress, remove one, re-check */
     var ipr2 = q(".ipr2"), igp = q(".igp"), ipt = q(".ipt"), ig = q(".ig"), ipf = q(".ipf"), ish = q(".ish"), ipj = q(".ipj"),
         ippb = q(".ippb"), ipn = q(".ipn"), ipc = q(".ipc"), ipv = q(".ipv"), ipvh = q(".ipvh"), ibd = q(".ibd"), ipl2 = q(".ipl2"),
-        ic2 = q(".ic2"), irt = q(".irt"), ipm = q(".ipm"), ipv2 = q(".ipv2"), ipLoaded = false, quiet = document.createElement("button");
+        ic2 = q(".ic2"), irt = q(".irt"), ipm = q(".ipm"), ipv2 = q(".ipv2"), ipLoaded = false, quiet = document.createElement("button"),
+        ibest = q(".ibest"), ipaste = q(".ipaste"), ipcnt = q(".ipcnt");
     var IPX = {};
     function cName(x) { return lang() === "fa" ? (x.fa || x.en || x.cc || "") : (x.en || x.cc || ""); }
     function msCls(ms) { return ms < 150 ? "ok" : ms < 400 ? "warn" : "bad"; }
@@ -595,7 +612,7 @@
         if (!s2.done) { setTimeout(function () { if (IPJ === jid && document.body.contains(ipj)) ipPoll(jid); }, 900); return; }
         IPJ = null; ig.disabled = false; ipj.style.display = "none"; showBad(s2);
         if (!s2.results.length) { fail(T("ipNone")); return; }
-        call("/jinx/ip/save", { ips: s2.results.slice(0, 40), mode: "both", per: +ipr2.value, share: ish.checked }, ig, function (r) { ipt.value = ""; ipRender(r.mine); flash(T("ipApplied")); });
+        call("/jinx/ip/save", { ips: s2.results.slice(0, 60), mode: "both", per: +ipr2.value, share: ish.checked }, ig, function (r) { ipt.value = ""; ipRender(r.mine); flash(T("ipApplied")); });
       });
       if (pr && pr.then) pr.then(function () { if (!got && IPJ === jid) { IPJ = null; ig.disabled = false; ipj.style.display = "none"; } });
     }
@@ -614,6 +631,25 @@
     ic2.onclick = function () {
       if (ic2.dataset.c !== "1") { ic2.dataset.c = "1"; flash(T("rmAsk")); setTimeout(function () { ic2.dataset.c = ""; }, 2500); return; }
       call("/jinx/ip/clear", {}, ic2, function (r) { ipRender(r.mine); });
+    };
+    /* quick actions: Sukot Top-50 preset, clipboard paste and a live valid-IP counter */
+    function countValid() {
+      var toks = String(ipt.value || "").split(/[\n,;\s]+/), n = 0;
+      var v4 = /^(25[0-5]|2[0-4]\d|1?\d?\d)(\.(25[0-5]|2[0-4]\d|1?\d?\d)){3}(:\d{2,5})?(\/\d{1,2})?$/;
+      var v6l = /^[0-9A-Fa-f:]{2,39}\/\d{1,3}$/, v6 = /^[0-9A-Fa-f:]{2,39}$/;
+      for (var i = 0; i < toks.length; i++) {
+        var s = toks[i].trim();
+        if (v4.test(s) || v6l.test(s) || (s.indexOf(":") > -1 && v6.test(s))) n++;
+      }
+      ipcnt.textContent = n ? num(n) + T("ipValid") : "";
+      ipcnt.style.display = n ? "inline-flex" : "none";
+      return n;
+    }
+    ipt.addEventListener("input", countValid);
+    ibest.onclick = function () { ipt.value = IP50; countValid(); clear(); ipRun(ipt.value); };
+    ipaste.onclick = function () {
+      var go = function (t) { if (t && t.trim()) { ipt.value = t.trim(); countValid(); clear(); ipRun(ipt.value); } else { fail(T("ipPh")); ipt.focus(); } };
+      try { navigator.clipboard.readText().then(go, function () { fail(T("ipPh")); ipt.focus(); }); } catch (e) { fail(T("ipPh")); ipt.focus(); }
     };
     /* wiring */
     for (var t = 0; t < tabs.length; t++) tabs[t].onclick = function () {
@@ -810,7 +846,7 @@
   function skin() {
     if (document.getElementById("jx-skin")) return;
     var st = document.createElement("style"); st.id = "jx-skin";
-    st.textContent = "/* cosmetic skin: look & feel only, zero logic */*{scrollbar-width:thin;scrollbar-color:hsl(var(--primary)/.35) transparent}::-webkit-scrollbar{width:9px;height:9px}::-webkit-scrollbar-track{background:transparent}::-webkit-scrollbar-thumb{background:hsl(var(--primary)/.3);border-radius:99px;border:2px solid transparent;background-clip:padding-box}::-webkit-scrollbar-thumb:hover{background:hsl(var(--primary)/.5);background-clip:padding-box}::selection{background:hsl(var(--primary)/.28)}button{transition:transform .12s ease,box-shadow .12s ease,background-color .15s ease,color .15s ease,border-color .15s ease}button:active{transform:scale(.97)}.bg-card{box-shadow:0 1px 2px rgb(0 0 0/.05),0 14px 36px -20px rgb(0 0 0/.5)}input,textarea,select{transition:border-color .15s ease,box-shadow .15s ease}input:focus-visible,textarea:focus-visible{box-shadow:0 0 0 1px hsl(var(--ring)/.55),0 0 0 4px hsl(var(--ring)/.16)}table tbody tr{transition:background-color .15s ease}aside [data-sidebar=\"menu-button\"],aside [data-sidebar=\"menu-sub-button\"]{transition:background-color .15s ease,color .15s ease,transform .15s ease}aside [data-sidebar=\"menu-button\"]:hover,aside [data-sidebar=\"menu-sub-button\"]:hover{transform:translateX(-2px)}[dir=ltr] aside [data-sidebar=\"menu-button\"]:hover,[dir=ltr] aside [data-sidebar=\"menu-sub-button\"]:hover{transform:translateX(2px)}html.jx-login body::before{content:\"\";position:fixed;inset:-25%;z-index:0;pointer-events:none;filter:blur(8px);background:radial-gradient(42% 38% at 18% 12%,hsl(var(--primary)/.13),transparent 62%),radial-gradient(40% 36% at 82% 88%,hsl(var(--primary)/.09),transparent 62%),radial-gradient(30% 30% at 72% 8%,hsl(var(--primary)/.06),transparent 60%);animation:jxaur 16s ease-in-out infinite alternate}@keyframes jxaur{0%{transform:translate3d(0,0,0) scale(1)}100%{transform:translate3d(2.5%,-2%,0) scale(1.05)}}html.jx-login .bg-card{border-color:hsl(var(--primary)/.35);box-shadow:0 30px 90px -30px hsl(var(--primary)/.45),0 10px 30px -14px rgb(0 0 0/.45)}#jx-brand{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);z-index:2147483000;display:flex;align-items:center;gap:8px;padding:8px 16px;border-radius:999px;pointer-events:none;direction:ltr;font:800 12px/1 \"Segoe UI\",Arial,sans-serif;letter-spacing:3.5px;color:hsl(var(--foreground));background:hsl(var(--card)/.55);border:1px solid hsl(var(--primary)/.4);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 10px 34px -14px hsl(var(--primary)/.6)}#jx-brand i{width:18px;height:18px;border-radius:6px;display:grid;place-items:center;font:italic 700 11px Georgia,serif;color:hsl(var(--primary-foreground));background:linear-gradient(135deg,hsl(var(--primary)),hsl(var(--primary)/.55));letter-spacing:0;box-shadow:0 0 12px hsl(var(--primary)/.5)}@media(prefers-reduced-motion:reduce){html.jx-login body::before{animation:none}}";
+    st.textContent = "/* cosmetic skin: look & feel only, zero logic */*{scrollbar-width:thin;scrollbar-color:hsl(var(--primary)/.35) transparent}::-webkit-scrollbar{width:9px;height:9px}::-webkit-scrollbar-track{background:transparent}::-webkit-scrollbar-thumb{background:hsl(var(--primary)/.3);border-radius:99px;border:2px solid transparent;background-clip:padding-box}::-webkit-scrollbar-thumb:hover{background:hsl(var(--primary)/.5);background-clip:padding-box}::selection{background:hsl(var(--primary)/.28)}button{transition:transform .12s ease,box-shadow .12s ease,background-color .15s ease,color .15s ease,border-color .15s ease}button:active{transform:scale(.97)}.bg-card{box-shadow:0 1px 2px rgb(0 0 0/.05),0 14px 36px -20px rgb(0 0 0/.5)}input,textarea,select{transition:border-color .15s ease,box-shadow .15s ease}input:focus-visible,textarea:focus-visible{box-shadow:0 0 0 1px hsl(var(--ring)/.55),0 0 0 4px hsl(var(--ring)/.16)}table tbody tr{transition:background-color .15s ease}aside [data-sidebar=\"menu-button\"],aside [data-sidebar=\"menu-sub-button\"]{transition:background-color .15s ease,color .15s ease,transform .15s ease}aside [data-sidebar=\"menu-button\"]:hover,aside [data-sidebar=\"menu-sub-button\"]:hover{transform:translateX(-2px)}[dir=ltr] aside [data-sidebar=\"menu-button\"]:hover,[dir=ltr] aside [data-sidebar=\"menu-sub-button\"]:hover{transform:translateX(2px)}html.jx-login body::before{content:\"\";position:fixed;inset:-25%;z-index:0;pointer-events:none;filter:blur(8px);background:radial-gradient(42% 38% at 18% 12%,hsl(var(--primary)/.13),transparent 62%),radial-gradient(40% 36% at 82% 88%,hsl(var(--primary)/.09),transparent 62%),radial-gradient(30% 30% at 72% 8%,hsl(var(--primary)/.06),transparent 60%);animation:jxaur 16s ease-in-out infinite alternate}@keyframes jxaur{0%{transform:translate3d(0,0,0) scale(1)}100%{transform:translate3d(2.5%,-2%,0) scale(1.05)}}html.jx-login .bg-card{border-color:hsl(var(--primary)/.35);box-shadow:0 30px 90px -30px hsl(var(--primary)/.45),0 10px 30px -14px rgb(0 0 0/.45)}#jx-brand{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);z-index:2147483000;display:flex;align-items:center;gap:8px;padding:8px 16px;border-radius:999px;pointer-events:none;direction:ltr;font:800 12px/1 \"Segoe UI\",Arial,sans-serif;letter-spacing:3.5px;color:hsl(var(--foreground));background:hsl(var(--card)/.55);border:1px solid hsl(var(--primary)/.4);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 10px 34px -14px hsl(var(--primary)/.6)}#jx-brand i{width:18px;height:18px;border-radius:6px;display:grid;place-items:center;font:italic 700 11px Georgia,serif;color:hsl(var(--primary-foreground));background:linear-gradient(135deg,hsl(var(--primary)),hsl(var(--primary)/.55));letter-spacing:0;box-shadow:0 0 12px hsl(var(--primary)/.5)}button.bg-primary,a.bg-primary{background-image:linear-gradient(140deg,hsl(var(--primary)),hsl(var(--primary)/.72));box-shadow:0 6px 18px -8px hsl(var(--primary)/.75)}[data-sidebar=\"menu-button\"][data-active=\"true\"]{box-shadow:0 0 0 1px hsl(var(--primary)/.28),0 8px 22px -12px hsl(var(--primary)/.55)}html:not(.jx-login) body::after{content:\"\";position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(48% 38% at 86% 6%,hsl(var(--primary)/.07),transparent 62%),radial-gradient(42% 34% at 6% 94%,hsl(var(--primary)/.06),transparent 62%),radial-gradient(30% 26% at 60% 40%,hsl(var(--primary)/.03),transparent 60%)}.pg-ok .pr>i{box-shadow:0 0 10px hsl(var(--primary)/.55)}.pg-ok .ist>div{position:relative;overflow:hidden;transition:border-color .2s ease}.pg-ok .ist>div::before{content:\"\";position:absolute;inset-inline-start:0;top:10px;bottom:10px;width:3px;border-radius:999px;background:linear-gradient(hsl(var(--primary)),hsl(var(--primary)/.15))}.pg-ok .ist>div:hover{border-color:hsl(var(--primary)/.4)}.pg-ok .bdg.ok{box-shadow:0 0 10px -4px rgb(22 163 74/.6)}@media(prefers-reduced-motion:reduce){html.jx-login body::before{animation:none}}";
     document.head.appendChild(st);
   }
   function brandChip() {
@@ -827,6 +863,67 @@
     } else if ((logged || !pw) && el) el.remove();
   }
 
+  /* ---------- 3) color themes (رنگ‌بندی): CSS-variable overrides only — appearance, never logic ---------- */
+  var THEMES = [
+    { id: "def",    name: "thDef" },
+    { id: "ice",    name: "th1", p: "187 94% 42%", f: "200 100% 9%",  r: "187 94% 52%" },
+    { id: "emerald", name: "th2", p: "152 76% 38%", f: "0 0% 100%", r: "152 76% 48%" },
+    { id: "violet", name: "th3", p: "262 83% 62%", f: "0 0% 100%", r: "262 83% 72%" },
+    { id: "rose",   name: "th4", p: "346 82% 55%", f: "0 0% 100%", r: "346 82% 65%" },
+    { id: "sunset", name: "th5", p: "32 95% 50%",  f: "26 80% 10%", r: "32 95% 60%" },
+    { id: "ocean",  name: "th6", p: "217 91% 52%", f: "0 0% 100%", r: "217 91% 62%" }
+  ];
+  var TKEY = "jx-theme", themeApplied = null;
+  function themeId() { try { var v = localStorage.getItem(TKEY); for (var i = 0; i < THEMES.length; i++) if (THEMES[i].id === v) return v; } catch (e) {} return "def"; }
+  function applyTheme(id) {
+    if (themeApplied === id) return; themeApplied = id;
+    var st = document.getElementById("jx-theme-css");
+    if (id === "def") { if (st) st.remove(); return; }
+    var t = null; for (var i = 0; i < THEMES.length; i++) if (THEMES[i].id === id) t = THEMES[i];
+    if (!t) return;
+    if (!st) { st = document.createElement("style"); st.id = "jx-theme-css"; document.head.appendChild(st); }
+    st.textContent = "html{--primary:" + t.p + "!important;--ring:" + (t.r || t.p) + "!important;--primary-foreground:" + t.f + "!important;--sidebar-primary:" + t.p + "!important;--sidebar-ring:" + (t.r || t.p) + "!important}";
+  }
+  function setTheme(id) { try { localStorage.setItem(TKEY, id); } catch (e) {} applyTheme(id); renderThemePop(); }
+  function renderThemePop() {
+    var pop = document.getElementById("jx-theme-pop"); if (!pop) return;
+    pop.textContent = "";
+    var cur = themeId();
+    THEMES.forEach(function (t) {
+      var b = document.createElement("button"); b.type = "button"; b.className = "jx-thi" + (t.id === cur ? " on" : "");
+      var dot = document.createElement("i");
+      dot.style.background = t.p ? "linear-gradient(135deg,hsl(" + t.p + "),hsl(" + (t.r || t.p) + "))" : "hsl(var(--muted))";
+      b.appendChild(dot);
+      var sp = document.createElement("span"); sp.textContent = T(t.name); b.appendChild(sp);
+      if (t.id === cur) { var ck = document.createElement("em"); ck.innerHTML = I.check; b.appendChild(ck); }
+      b.onclick = function (e) { e.stopPropagation(); setTheme(t.id); };
+      pop.appendChild(b);
+    });
+  }
+  function themeUI() {
+    var btn = document.getElementById("jx-theme-btn");
+    if (!btn) {
+      if (!document.getElementById("jx-theme-ui-css")) {
+        var st = document.createElement("style"); st.id = "jx-theme-ui-css";
+        st.textContent = "#jx-theme-btn{position:fixed;bottom:16px;inset-inline-end:16px;z-index:2147483000;width:44px;height:44px;border-radius:999px;border:1px solid hsl(var(--primary)/.45);background:hsl(var(--card)/.72);color:hsl(var(--primary));backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:0 10px 30px -10px hsl(var(--primary)/.65),0 2px 10px rgb(0 0 0/.25);cursor:pointer;display:grid;place-items:center;transition:transform .15s ease,box-shadow .15s ease}" +
+          "#jx-theme-btn:hover{transform:translateY(-2px) rotate(-8deg);box-shadow:0 14px 36px -10px hsl(var(--primary)/.8),0 2px 10px rgb(0 0 0/.25)}#jx-theme-btn svg{width:20px;height:20px}" +
+          "#jx-theme-pop{position:fixed;bottom:68px;inset-inline-end:16px;z-index:2147483001;min-width:200px;padding:6px;border-radius:14px;border:1px solid hsl(var(--border));background:hsl(var(--popover,var(--card)));color:hsl(var(--popover-foreground,var(--foreground)));box-shadow:0 24px 60px -12px rgb(0 0 0/.45);display:none;flex-direction:column;gap:2px;animation:jxin2 .18s ease}" +
+          "@keyframes jxin2{from{opacity:0;transform:translateY(4px)}}#jx-theme-pop.on{display:flex}.jx-thi{display:flex;align-items:center;gap:10px;width:100%;padding:8px 10px;border:0;border-radius:9px;background:none;color:inherit;font:inherit;font-size:13.5px;cursor:pointer;text-align:start}" +
+          ".jx-thi:hover{background:hsl(var(--accent,var(--muted)))}.jx-thi i{width:18px;height:18px;border-radius:50%;flex-shrink:0;box-shadow:inset 0 0 0 1px rgb(0 0 0/.15)}.jx-thi span{flex:1}.jx-thi em{width:16px;height:16px;color:hsl(var(--primary))}.jx-thi em svg{width:16px;height:16px}";
+        document.head.appendChild(st);
+      }
+      btn = document.createElement("button"); btn.id = "jx-theme-btn"; btn.type = "button"; btn.setAttribute("aria-label", T("theme")); btn.title = T("theme"); btn.innerHTML = I.palette;
+      var pop = document.createElement("div"); pop.id = "jx-theme-pop";
+      btn.onclick = function (e) { e.stopPropagation(); var on = pop.classList.toggle("on"); if (on) renderThemePop(); };
+      pop.onclick = function (e) { e.stopPropagation(); };
+      document.addEventListener("click", function (e) { if (pop.classList.contains("on") && !pop.contains(e.target) && !btn.contains(e.target)) pop.classList.remove("on"); });
+      document.addEventListener("keydown", function (e) { if (e.key === "Escape") pop.classList.remove("on"); });
+      document.body.appendChild(pop); document.body.appendChild(btn);
+    }
+    btn.title = T("theme"); btn.setAttribute("aria-label", T("theme"));
+    var pop2 = document.getElementById("jx-theme-pop"); if (pop2) pop2.dir = lang() === "fa" ? "rtl" : "ltr";
+  }
+
   /* ---------- run + keep up with page changes ---------- */
   var queued = false;
   function tick() {
@@ -834,6 +931,8 @@
     try { pages(); } catch (e) {}
     try { channelItem(); } catch (e) {}
     try { skin(); } catch (e) {}
+    try { applyTheme(themeId()); } catch (e) {}
+    try { themeUI(); } catch (e) {}
     try { brandChip(); } catch (e) {}
   }
   var lastRun = 0;
