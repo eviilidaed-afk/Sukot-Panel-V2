@@ -90,12 +90,12 @@ http {
       sub_filter '</head>' '<script src="/jinx-ui.js" defer></script></head>';
       # PasarGuard's own Telegram links -> the owner's channel (cosmetic rewrite of the dashboard
       # assets only; API JSON is never filtered because application/json is not in sub_filter_types)
-      sub_filter 't.me/Pasar_Guard' 't.me/SUKOT1344';
-      sub_filter 't.me/PasarGuardGP' 't.me/SUKOT1344';
-      sub_filter 't.me/PasarGuard' 't.me/SUKOT1344';
-      sub_filter 't.me/pasarguard' 't.me/SUKOT1344';
-      sub_filter '@Pasar_Guard' '@SUKOT1344';
-      sub_filter '@PasarGuardGP' '@SUKOT1344';
+      sub_filter 't.me/Pasar_Guard' 't.me/MrEvilDaeD';
+      sub_filter 't.me/PasarGuardGP' 't.me/MrEvilDaeD';
+      sub_filter 't.me/PasarGuard' 't.me/MrEvilDaeD';
+      sub_filter 't.me/pasarguard' 't.me/MrEvilDaeD';
+      sub_filter '@Pasar_Guard' '@MrEvilDaeD';
+      sub_filter '@PasarGuardGP' '@MrEvilDaeD';
       access_log /run/jinx/host.log jxhost if=$jx_learn;
     }
 
