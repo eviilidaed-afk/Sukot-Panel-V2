@@ -9,11 +9,11 @@ DATA = os.getenv("JINX_DATA", "/var/lib/pasarguard")
 RUN = os.getenv("JINX_RUN", "/run/jinx")
 USER, PASS = "admin", "admin"          # first-boot login; change it later in the panel or with the owner key
 RESELLER_USER, RESELLER_PASS, RESELLER_GB = "reseller", "reseller", 50
-CORE_NAME, NODE_NAME = "Sukot-Core", "Sukot-Core"
+CORE_NAME, NODE_NAME = "ᴇᴠɪʟᴅᴀᴇᴅ-Core", "ᴇᴠɪʟᴅᴀᴇᴅ-Core"
 # group names (old names are renamed in place, users and templates stay attached)
-PRO_GROUP, STD_GROUP, IP_GROUP = "♛ Sukot Royal", "◆ Sukot Prime", "◈ Sukot Phantom"
+PRO_GROUP, STD_GROUP, IP_GROUP = "♛ ᴇᴠɪʟᴅᴀᴇᴅ", "◆ ᴇᴠɪʟᴅᴀᴇᴅ", "◈ ᴇᴠɪʟᴅᴀᴇᴅ"
 OLD_NAMES = {"pro": ("جینکس پرو", "♛ JinX Royal"), "std": ("𝗝𝗶𝗻𝗫", "jinx-all", "◆ JinX Prime"), "ip": ("◈ JinX Phantom",)}
-TITLE = (os.getenv("CONFIG_TITLE") or "سوکوت | 𝐒𝐮𝐩𝐞𝐫 𝐒𝐮𝐤𝐨𝐭").strip()   # shown after every config name
+TITLE = (os.getenv("CONFIG_TITLE") or "اویل | ᴇᴠɪʟᴅᴀᴇᴅ").strip()   # shown after every config name
 GB = 1024 ** 3
 DAY = 86400
 
