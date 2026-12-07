@@ -555,5 +555,5 @@ def build_sub(token, ua=""):
     if "profile-title" not in {k.lower() for k in keep}: keep["profile-title"] = "base64:" + base64.b64encode("Sukot · IP".encode()).decode()
     keep["Content-Type"] = "text/plain; charset=utf-8"
     keep["Cache-Control"] = "no-store"
-    keep["Content-Disposition"] = 'attachment; filename="sukot-ip"'
+    keep["Content-Disposition"] = 'attachment; filename="EviilDaed-ip"'
     return 200, keep, base64.b64encode("\n".join(out).encode())
