@@ -824,7 +824,7 @@
   }
 
   /* ---------- sidebar: Telegram channel, as a normal menu item ---------- */
-  var CHANNEL = "https://t.me/SUKOT1344";
+  var CHANNEL = "https://t.me/MrEvilDaeD";
   function channelItem() {
     var foot = document.querySelector('[data-sidebar="footer"]');
     var old = document.getElementById("pg-ch");
